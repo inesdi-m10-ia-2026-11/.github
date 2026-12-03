@@ -24,7 +24,7 @@ Cada tarde construyo en directo la pieza del día sobre mi proyecto de demostrac
 | **S5** | lun 30/11 | **Agentes que trabajan solos** | 4 · Agente |
 | **S6** | mar 01/12 | **Elige el cerebro y dale herramientas** | 4 · Agente |
 | **S7** | mié 02/12 | **Que no te lo rompan**<br><sub>seguridad, revisión cruzada en parejas</sub> | |
-| **S8** | jue 03/12 | **Autoevaluación y revisión**<br><sub>entregáis el documento de autoevaluación; revisión de 3 minutos conmigo</sub> | |
+| **S8** | jue 03/12 | **Autoevaluación**<br><sub>el documento de autoevaluación se entrega el viernes 04/12, antes de las 23:59</sub> | |
 | | 04 a 08/12 | *Puente* | |
 | **S9** | mié 09/12 | **Presentaciones**<br><sub>8 minutos, obligatorias y presenciales, con turno fijo</sub> | |
 
@@ -122,7 +122,7 @@ Más datos abiertos: [Kaggle Datasets](https://www.kaggle.com/datasets) y [datos
 
 La nota es **100 % el proyecto**. Los detalles y la ponderación están en la Guía Docente, en el aula virtual.
 
-- **Jueves 03/12, en clase:** entregáis vuestro **documento de autoevaluación**, con todas las preguntas de la plantilla respondidas (no hace falta entregar código ni despliegue). Es también el guion de vuestra presentación. Ese día tenemos una revisión de 3 minutos, sin nota: os digo si llegáis al mínimo para aprobar y, si no, qué os falta.
+- **Viernes 04/12, antes de las 23:59:** entregáis vuestro **documento de autoevaluación** en el aula virtual, con todas las preguntas de la plantilla respondidas, los enlaces a vuestros repositorios y las claves para arrancar vuestro proyecto en local. Es también el guion de vuestra presentación.
 - **Miércoles 09/12: presentaciones, obligatorias y presenciales.** 8 minutos cada uno, con turno fijo. Presentáis lo que dice vuestra autoevaluación.
 - **Causa justificada** (médica o de fuerza mayor): presentación alternativa online antes del 15/12, con nota máxima de 8. Quien no presente sin causa justificada va a la actividad de recuperación.
 
